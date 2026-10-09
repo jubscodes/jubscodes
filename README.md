@@ -1,6 +1,6 @@
 # hey, i'm jubs ✧
 
-product engineer @ shippit. full-stack on a tokenized real-estate platform (BWB) — front-end, backend, blockchain architecture. plus front-end and claude plugin development across shippit's internal products.
+CTO @ Mutav and Head of Product @ Rivool. Product engineer building full‑stack, neobank platforms — design, front-end, backend, and blockchain architecture.
 
 **cofounder of:**
 - notus labs (2023–2025, COO) — shipped chainless, a brazilian crypto-fintech mobile app, at blockchain rio
