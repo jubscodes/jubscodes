@@ -6,9 +6,8 @@ CTO @ Mutav and Head of Product @ Rivool. Product engineer building full‑stack
 - notus labs (2023–2025, COO) — shipped chainless, a brazilian crypto-fintech mobile app, at blockchain rio
 - luxy (2021–2022, project lead) — multichain NFT marketplace
 
-**personal projects:**
+**Open Source tooling:**
 - [get-shit-pretty](https://github.com/jubscodes/get-shit-pretty) — design engineering for AI coding tools
-- [cyphercn](https://github.com/jubscodes/cyphercn) — retro-styled shadcn component registry
 
 **stack:** react · typescript · convex · tailwind · shadcn · privy · wagmi
 
