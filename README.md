@@ -1,8 +1,8 @@
 # Julia Buratto
 
-I build products from the ground up, usually with a small team and a few agents, and I keep wondering what it takes for that kind of software to be trusted with people's money and work.
+I build onchain fintech for Brazil, from the contracts underneath to the app and the agent tooling a small team ships with.
 
-I'm a software engineer. These days that's [Mutav](https://github.com/mutav-finance), where I'm co-founder and CTO, and Rivool, where I'm head of product engineering. I've led development teams since 2021, at LUXY, Notus, Shippit and now Mutav.
+I'm a software engineer. These days that's [Mutav](https://github.com/mutav-finance), where I'm co-founder and CTO, and Rivool, where I'm head of product engineering and write much of the web app. I've led development teams since 2021, at LUXY, Notus, Shippit and now Mutav.
 
 ## What you can open
 
@@ -10,13 +10,18 @@ I'm a software engineer. These days that's [Mutav](https://github.com/mutav-fina
 - [get-shit-pretty](https://github.com/jubscodes/get-shit-pretty): agent tooling for design work, from brand strategy to implemented UI.
 - [harness](https://github.com/jubscodes/harness): the skills, review agents and scripts I code with. Copy what you want.
 
-## What you can't
+## Daily work, in private repositories
 
-Most of my daily work is in private repositories: the Rivool web app, its design tokens and the team's agent harness, and Mutav's operations platform.
+The Rivool web app, its design tokens and the team's agent harness, and Mutav's operations platform.
+
+## Before this
+
+- Notus Labs (2023–2025, cofounder): shipped Chainless, a Brazilian crypto-fintech mobile app.
+- LUXY (2021–2022, cofounder and project lead): a multichain NFT marketplace.
 
 ## How this code gets made
 
-Mostly with coding agents. I decide what gets built and how it's structured, I read what they write, and I build the checks around them.
+With coding agents, under a harness I build and maintain. I decide what gets built and how it's structured, I read what they write, and I build the checks around them.
 
 TypeScript · React · Next.js · Convex · Rust (Anchor, Soroban)
 
