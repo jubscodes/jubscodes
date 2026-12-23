@@ -2,7 +2,7 @@
 
 I build onchain fintech for Brazil, from the contracts underneath to the app and the agent tooling a small team ships with.
 
-I'm a software engineer. These days that's [Mutav](https://github.com/mutav-finance), where I'm co-founder and CTO, and Rivool, where I'm head of product engineering and write much of the web app. I've led development teams since 2021, at LUXY, Notus, Shippit and now Mutav.
+I'm a software engineer. These days that's [Mutav](https://github.com/mutav-finance), where I'm cofounder and CTO, and Rivool, where I'm head of product engineering and write much of the web app. I've led development teams since 2021, at LUXY, Notus, Shippit and now Mutav.
 
 ## What you can open
 
