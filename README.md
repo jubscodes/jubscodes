@@ -1,6 +1,6 @@
 # Julia Buratto
 
-I build onchain fintech for Brazil, from the contracts underneath to the app and the agent tooling a small team ships with.
+I develop blockchain fintechs, and the guardrails that let a small team ship them with AI.
 
 I'm a software engineer. These days that's [Mutav](https://github.com/mutav-finance), where I'm cofounder and CTO, and Rivool, where I'm head of product engineering and write much of the web app. I've led development teams since 2021, at LUXY, Notus, Shippit and now Mutav.
 
