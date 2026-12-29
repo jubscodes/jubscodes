@@ -13,7 +13,7 @@ I'm a software engineer. These days that's [Mutav](https://github.com/mutav-fina
 
 The Rivool web app, its design tokens and the team's agent harness, and Mutav's operations platform.
 
-Mutav's Solana protocol: a reserve protocol for rental guarantees in Brazil. It refuses any capital movement that would leave the guarantees under-covered, and never blocks a claim payment on coverage. On devnet, unaudited. The code is private during the audit.
+Mutav's Solana protocol: a reserve protocol for rental guarantees in Brazil. It refuses any capital movement that would leave the guarantees under-covered, and never blocks a claim payment on coverage. On devnet, undergoing audit. The code is private for now.
 
 ## Before this
 
